@@ -12,7 +12,6 @@ Modification source, organized by feature. No version history, separate fix pack
 | TRIM Slider | [06_trim_slider.S](mods/06_trim_slider.S) | ✓ | Native |
 | Track Programs | [07_track_programs.S](mods/07_track_programs.S) | ✓ | Native |
 | REGIONS | [08_regions.S](mods/08_regions.S) | ✓ | ✓ |
-| Lazy chop | [09_lazy_chop.S](mods/09_lazy_chop.S) | ✓ | ✓ |
 | LPF / HPF (FREQ 0–200) | [10_lpf_hpf.S](mods/10_lpf_hpf.S) | ✓ | ✓ |
 | Input Thru + PLAY / STOP on RECORD | [11_input_thru.S](mods/11_input_thru.S) | ✓ | ✓ |
 | FORMAT and larger HFE (2.21 / 4.42 MB) | [12_format_large_hfe.S](mods/12_format_large_hfe.S) | ✓ | ✓ |
@@ -24,8 +23,9 @@ Modification source, organized by feature. No version history, separate fix pack
 | Sampling Mode (SP1200 / S900) | [19_sampling_mode.S](mods/19_sampling_mode.S) | ✓ | ✓ |
 | RESAMPLE | [20_resample.S](mods/20_resample.S) | ✓ | — |
 | GRID VIEW | [21_grid_view.S](mods/21_grid_view.S) | ✓ | ✓ |
+| Lazy chop | [22_lazy_chop.S](mods/22_lazy_chop.S) | ✓ | ✓ |
 
-Files 01–08 are the earlier snapshots (**Classic C17 R2 + REGIONS ALPHA23** and **XL Update 1.3 + REGIONS ALPHA02**; REGIONS remains experimental). Files 09–21 come from the 2.1 line. MPC3000 swing is not part of this package yet. Lazy chop and LPF / HPF (09, 10) are the feature bodies; their call sites live in the REGIONS units, so they are not independent of file 08.
+Files 01–08 are the earlier snapshots (**Classic C17 R2 + REGIONS ALPHA23** and **XL Update 1.3 + REGIONS ALPHA02**; REGIONS remains experimental). Files 10–22 come from the 2.1 line. `09_ping_pong.S` is a separate contribution. MPC3000 swing is not part of this package yet. Lazy chop and LPF / HPF (22, 10) are the feature bodies; their call sites live in the REGIONS units, so they are not independent of file 08.
 
 ## Sources
 

@@ -1,6 +1,6 @@
 # Working on the mod sources
 
-- Keep one feature source file per mod under mods/ (01–21). Integrate corrections into the relevant feature; do not add historical candidates or separate fix packages.
+- Keep one feature source file per mod under mods/ (01–22). Integrate corrections into the relevant feature; do not add historical candidates or separate fix packages.
 - Do not use skills, build, test, regenerate CMake projects, assemble firmware, run installers, launch apps or emulators, or execute firmware without the user's explicit instruction. Static reading and syntax inspection are allowed.
 - Preserve unrelated edits and every original input. Never overwrite input firmware or existing build outputs.
 - Do not publish firmware, ROMs, HFE/IMG media, user samples, credentials or signing files.
