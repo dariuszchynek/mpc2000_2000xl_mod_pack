@@ -1,6 +1,6 @@
-# MPC2000 / MPC2000XL — 8 mods
+# MPC2000 / MPC2000XL — mods
 
-Final modification source, organized by feature. No version history, separate fix packages, installers, test fixtures or firmware images.
+Modification source, organized by feature. No version history, separate fix packages, installers, test fixtures or firmware images.
 
 | Mod | Source | Classic | XL |
 | --- | --- | :---: | :---: |
@@ -12,8 +12,20 @@ Final modification source, organized by feature. No version history, separate fi
 | TRIM Slider | [06_trim_slider.S](mods/06_trim_slider.S) | ✓ | Native |
 | Track Programs | [07_track_programs.S](mods/07_track_programs.S) | ✓ | Native |
 | REGIONS | [08_regions.S](mods/08_regions.S) | ✓ | ✓ |
+| Lazy chop | [09_lazy_chop.S](mods/09_lazy_chop.S) | ✓ | ✓ |
+| LPF / HPF (FREQ 0–200) | [10_lpf_hpf.S](mods/10_lpf_hpf.S) | ✓ | ✓ |
+| Input Thru + PLAY / STOP on RECORD | [11_input_thru.S](mods/11_input_thru.S) | ✓ | ✓ |
+| FORMAT and larger HFE (2.21 / 4.42 MB) | [12_format_large_hfe.S](mods/12_format_large_hfe.S) | ✓ | ✓ |
+| Sorted file list | [14_sorted_file_list.S](mods/14_sorted_file_list.S) | ✓ | — |
+| Double STOP | [15_double_stop.S](mods/15_double_stop.S) | ✓ | ✓ |
+| EB16 Delay up to 670 ms | [16_eb16_delay.S](mods/16_eb16_delay.S) | ✓ | ✓ |
+| SHIFT + FULL LEVEL — Track Mute | [17_track_mute_key.S](mods/17_track_mute_key.S) | ✓ | — |
+| STEP — Move Event | [18_step_move.S](mods/18_step_move.S) | ✓ | ✓ |
+| Sampling Mode (SP1200 / S900) | [19_sampling_mode.S](mods/19_sampling_mode.S) | ✓ | ✓ |
+| RESAMPLE | [20_resample.S](mods/20_resample.S) | ✓ | — |
+| GRID VIEW | [21_grid_view.S](mods/21_grid_view.S) | ✓ | ✓ |
 
-The selected final snapshots are **Classic C17 R2 + REGIONS ALPHA23** and **XL Update 1.3 + REGIONS ALPHA02**. “Final” identifies the selected source versions; REGIONS remains experimental.
+Files 01–08 are the earlier snapshots (**Classic C17 R2 + REGIONS ALPHA23** and **XL Update 1.3 + REGIONS ALPHA02**; REGIONS remains experimental). Files 09–21 come from the 2.1 line. MPC3000 swing is not part of this package yet. Lazy chop and LPF / HPF (09, 10) are the feature bodies; their call sites live in the REGIONS units, so they are not independent of file 08.
 
 ## Sources
 
