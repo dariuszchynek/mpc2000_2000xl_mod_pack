@@ -43,4 +43,4 @@ were performed while preparing this source-only package.
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE.md): use, modification and redistribution for permitted noncommercial purposes. Commercial use outside those permissions requires a separate agreement. A free download can still have a commercial purpose. This is a source-available release with a noncommercial restriction, not unrestricted open source. See [NOTICE.md](NOTICE.md).
+[MIT](LICENSE.md), except `mods/09_ping_pong.S` (contributed by andresavellan), which remains under [PolyForm Noncommercial 1.0.0](LICENSE-PolyForm-Noncommercial-1.0.0.md) unless its author agrees to other terms. This license covers only our own modification source; it grants no rights to Akai firmware or other third-party materials. See [NOTICE.md](NOTICE.md).

@@ -12,4 +12,4 @@
 - This is a source collection, without the complete firmware integration recipe. Do not claim that the assembly files alone reproduce a working OS.
 - Keep shared routines, section selectors and model-specific dependencies explicit when editing the source.
 - Distinguish static byte evidence, actual assembly, emulator results, audio and hardware verification. No assembly or runtime validation was performed for this source-only package.
-- Retain the PolyForm Noncommercial license and required copyright notice. Do not claim rights to third-party firmware or describe this release as unrestricted open source.
+- Keep the MIT license and required copyright notice (mods/09_ping_pong.S stays under PolyForm Noncommercial as a third-party contribution; see NOTICE.md). Do not claim rights to third-party firmware.
